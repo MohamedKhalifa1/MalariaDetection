@@ -1,47 +1,29 @@
 # Malaria Detection with CNN Models
 
-This repository contains code for training Convolutional Neural Network (CNN) models for malaria detection using three different approaches: Sequential model, Functional API, and Subclassing. Each approach is implemented in a separate Python file.
+Convolutional neural networks that classify blood-cell images as parasitized or uninfected, built three ways in TensorFlow/Keras to compare the Sequential API, the Functional API and model subclassing.
 
-## Models
+## Notebooks
 
-1. **Sequential Model**: The Sequential approach is implemented in `malaria_classifiaction.ipynb`. This file contains the code for building, training, and evaluating the Sequential CNN model for malaria detection.
+| Approach | Notebook |
+|---|---|
+| Sequential model | `malaria_classifiaction.ipynb` |
+| Functional API | `functional_api_malaria.ipynb` |
+| Subclassed model | `subclass_malaria.ipynb` |
 
-2. **Functional API Model**: The Functional API approach is implemented in `functional_api_malaria.ipynb`. This file contains the code for building, training, and evaluating the Functional API CNN model for malaria detection.
+Each notebook builds, trains and evaluates its model and reports precision, recall, F1, accuracy, a confusion matrix and the ROC/AUC curve.
 
-3. **Subclassing Model**: The Subclassing approach is implemented in `subclassing_model.ipynb`. This file contains the code for building, training, and evaluating the Subclassing CNN model for malaria detection.
+## Results (test set, as printed in the notebook outputs)
 
-## Visualization and Evaluation Metrics
+| Approach | Precision | Recall | F1 |
+|---|---|---|---|
+| Sequential | 0.927 | 0.961 | 0.943 |
+| Functional API | 0.961 | 0.902 | 0.930 |
+| Subclassed | 0.915 | 0.976 | 0.945 (accuracy 0.942) |
 
-Each model includes visualization techniques and calculates the following evaluation metrics:
+## Run
 
-- F1 Score
-- Precision
-- Recall
-- Accuracy
-- Confusion matrix
-- AUC ROC Plot
-  
-## Repository Structure
-
-.
-├── malaria_classifiaction.ipynb
-├── functional_api_malaria.ipynb
-├── subclassing_model.ipynb
-└── README.md
-
-
-## Usage
-
-To train and evaluate each model:
-
-1. Clone this repository:
-   ```
-   git clone https://github.com/MohamedKhalifa1/MalariaDetection.git
-   cd MalariaDetection
-   ```
+Open any notebook in Jupyter or Google Colab and run all cells. Requires TensorFlow 2.x and `tensorflow-datasets`; the data is the `malaria` dataset loaded with `tfds.load('malaria')`.
 
 ## Contact
 
-For any questions or inquiries, feel free to reach out to Mohamed Khalifa at [m.ashraf.20162002@gmail.com](mailto:m.ashraf.20162002@gmail.com).
-
-
+Mohamed Khalifa - mohamed.ml.eng@gmail.com
